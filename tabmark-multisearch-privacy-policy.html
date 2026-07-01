@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Tabmark: Multisearch</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --text-secondary: #555555;
+    --border: #e5e5e5;
+    --accent: #007acc;
+    --code-bg: #f5f5f5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 4px;
+  }
+  .subtitle {
+    color: var(--text-secondary);
+    font-size: 15px;
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 16px;
+    margin: 24px 0 8px;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  code {
+    background: var(--code-bg);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 14.5px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    color: var(--text-secondary);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  a { color: var(--accent); }
+  .callout {
+    background: #f6faf7;
+    border: 1px solid #d9ecdd;
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin: 20px 0;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 13.5px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Tabmark – Multisearch (Chrome extension) · Last updated: July 2, 2026</p>
+
+  <p>Tabmark – Multisearch ("Tabmark", "the extension", "we") replaces Chrome's New Tab page with a multi-engine search dashboard and a set of browser widgets (Pinned Shortcuts, Recent History, Most Visited, Bookmarks Bar). This page explains exactly what data the extension reads, what it does with it, and what it never does.</p>
+
+  <div class="callout">
+    <p><strong>The short version:</strong> Tabmark reads your browsing history, top sites, and bookmarks locally, inside your own browser, to build the widgets on your New Tab page. That data is never sent to us or to any server we control. The extension has no ads, no analytics, and does not sell or share your data with third parties. Signing in with Google is entirely optional and only used to back up your own settings to your own Google Drive.</p>
+  </div>
+
+  <h2>1. Information the extension reads</h2>
+  <p>Tabmark requests the following Chrome permissions. Each one is used only for the feature described — never for tracking, advertising, or analytics.</p>
+
+  <table>
+    <tr><th>Permission</th><th>What it's used for</th></tr>
+    <tr>
+      <td><code>history</code></td>
+      <td>Reads your browsing history from the last 7 days to populate the "Recent History" widget, and to power the history-based autocomplete suggestions when you type in a search box or add a Pinned Shortcut. Read locally on-demand; never uploaded anywhere.</td>
+    </tr>
+    <tr>
+      <td><code>topSites</code></td>
+      <td>Reads Chrome's own "Most Visited" list to populate the "Most Visited" widget.</td>
+    </tr>
+    <tr>
+      <td><code>bookmarks</code></td>
+      <td>Reads the folder you use as your bookmarks bar to populate the "Bookmarks Bar" widget.</td>
+    </tr>
+    <tr>
+      <td><code>storage</code></td>
+      <td>Saves your search engine list, layout preferences, theme, pinned shortcuts, and search counter, either in <code>chrome.storage.sync</code> (so they follow you to other devices signed into the same Chrome profile, via Chrome's own built-in sync) or <code>chrome.storage.local</code> (for larger data like a custom background image).</td>
+    </tr>
+    <tr>
+      <td><code>identity</code></td>
+      <td>Used only if you choose to click "Continue with Google" in the Profile panel. See section 3 below.</td>
+    </tr>
+  </table>
+
+  <p>None of the data read through these permissions is transmitted to Tabmark's developer, to any analytics service, or to any advertiser. It is read into the New Tab page and rendered directly in your browser.</p>
+
+  <h2>2. Requests made to third-party services</h2>
+  <p>A few features need to contact an outside service to work. Here is the complete list — nothing else leaves your browser.</p>
+  <table>
+    <tr><th>Service</th><th>What is sent, and why</th></tr>
+    <tr>
+      <td>Google Favicons (<code>google.com/s2/favicons</code>)</td>
+      <td>The domain name of a search engine, history entry, top site, or bookmark (e.g. <code>github.com</code>) is sent to fetch its small site icon for display. No page content, full URLs, or personal data are sent — only the bare domain.</td>
+    </tr>
+    <tr>
+      <td>Google Suggest &amp; DuckDuckGo Suggest</td>
+      <td>If you type in the Google or DuckDuckGo search rows, the text you've typed so far is sent to that engine's official autocomplete endpoint to show live suggestions, the same way it would if you typed into that engine's own search box.</td>
+    </tr>
+    <tr>
+      <td>Wikipedia OpenSearch API</td>
+      <td>Same as above, for autocomplete suggestions when typing in the Wikipedia search row (if added from the engine catalog).</td>
+    </tr>
+    <tr>
+      <td>Open-Meteo (<code>open-meteo.com</code>)</td>
+      <td>If you grant the browser's location permission, your approximate coordinates are sent to this free, keyless weather API to show the current and next-day forecast. This only happens if you actively allow location access when prompted; the weather row stays hidden otherwise. Open-Meteo does not require any account or API key and, per its own policy, does not require registration or store personal data.</td>
+    </tr>
+    <tr>
+      <td>Google Fonts (<code>fonts.googleapis.com</code>)</td>
+      <td>Loads the "Inter" typeface used in the interface. This is a standard font-stylesheet request; no personal data is attached to it beyond what any browser normally sends when requesting a resource (e.g. IP address, as with any web request).</td>
+    </tr>
+    <tr>
+      <td>The search engine you use</td>
+      <td>When you search from any row, your query is sent to that engine (e.g. Google, YouTube, Amazon) exactly as if you had typed it directly into that engine's own site — the same way any search engine works.</td>
+    </tr>
+  </table>
+
+  <h2>3. Optional Google sign-in and Drive backup</h2>
+  <p>Signing in is never required — every feature of Tabmark works fully offline and signed out. If you choose to click "Continue with Google" from the Profile panel:</p>
+  <ul>
+    <li>Tabmark requests your basic Google profile (name, email address, profile picture) via Google's standard <code>openid</code>, <code>email</code>, and <code>profile</code> OAuth scopes, shown to you on Google's own consent screen before you approve anything.</li>
+    <li>If you use the "Back up now" or "Restore" buttons, Tabmark requests the <code>drive.appdata</code> scope, which only grants access to a private, hidden application-data folder tied to this extension — not your regular Google Drive files. This folder is not visible in the normal Google Drive interface, and Tabmark cannot see or touch any other file in your Drive.</li>
+    <li>The only thing ever written to that folder is a JSON export of your own Tabmark settings (engines, theme, pinned shortcuts, etc.) — the same data the "Export settings" button saves to a local file.</li>
+    <li>Your Google OAuth token is held in memory for the duration of the request only. It is never written to disk, to <code>chrome.storage</code>, or to any server. Signing out revokes the token immediately.</li>
+  </ul>
+
+  <h2>4. What we don't do</h2>
+  <ul>
+    <li>We do not run any analytics, telemetry, or usage-tracking SDK inside the extension.</li>
+    <li>We do not show ads, and we do not embed any third-party ad network.</li>
+    <li>We do not sell, rent, or share your browsing history, bookmarks, top sites, or any other personal data with any third party.</li>
+    <li>We do not operate a backend server that stores your data. Tabmark's developer never receives a copy of your history, bookmarks, settings, or Google Drive backup — that backup lives only in your own Google account.</li>
+    <li>We do not use your data to train any AI model.</li>
+  </ul>
+
+  <h2>5. Data retention and deletion</h2>
+  <p>All local data (settings, pinned shortcuts, search counter, custom background) is stored using Chrome's own <code>storage</code> APIs and is removed automatically the moment you uninstall the extension. If you signed in with Google and created a Drive backup, you can delete it at any time by revoking Tabmark's access at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>, which also removes the associated app-data folder.</p>
+
+  <h2>6. Children's privacy</h2>
+  <p>Tabmark is a general-audience browser utility and does not knowingly collect personal information from children. It has no account system of its own, and any information involved in the optional Google sign-in is handled entirely by Google under Google's own policies.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>If this policy changes, the "Last updated" date at the top of this page will be revised. Material changes will also be reflected in the extension's Chrome Web Store listing.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions, concerns, or feedback about privacy or anything else in Tabmark can be sent to <a href="mailto:a@eyyubovs.com?subject=Tabmark%20Multi-Search%20Extension%20Privacy">a@eyyubovs.com</a>.</p>
+
+  <footer>
+    Tabmark – Multisearch is designed by Nature Lovers.
+  </footer>
+
+</div>
+</body>
+</html>
